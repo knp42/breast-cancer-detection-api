@@ -2,6 +2,12 @@
 
 Projet de machine learning de bout en bout : un modèle prédit si une tumeur du sein est **bénigne** ou **maligne** à partir de 30 mesures cellulaires. Le modèle est ensuite servi par une **API REST FastAPI**, prête à être conteneurisée avec Docker.
 
+## 🌐 Démo en ligne
+
+L'API est déployée sur Render : **https://breast-cancer-detection-api-g3bu.onrender.com/docs**
+
+(Offre gratuite : la première requête après une période d'inactivité peut prendre jusqu'à une minute.)
+
 ## 📊 Données
 
 Le jeu de données utilisé est **Breast Cancer Wisconsin (Diagnostic)**, chargé avec `sklearn.datasets.load_breast_cancer` : 569 patientes et 30 caractéristiques (rayon, texture, périmètre, concavité…).
