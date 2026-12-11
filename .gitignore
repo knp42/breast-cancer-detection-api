@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Le modèle est régénéré avec train_model.py
+*.joblib
