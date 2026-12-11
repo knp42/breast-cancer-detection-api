@@ -8,6 +8,12 @@ L'API est déployée sur Render : **https://breast-cancer-detection-api-g3bu.onr
 
 (Offre gratuite : la première requête après une période d'inactivité peut prendre jusqu'à une minute.)
 
+## 🖥️ Application pour les non-programmeurs
+
+Une interface web Streamlit (`streamlit_app/app.py`) permet d'utiliser le modèle sans écrire de code : formulaire de saisie, exemples prêts à l'emploi, résultat en couleur, et analyse d'un fichier Excel/CSV de plusieurs patients.
+
+En local : `pip install -r streamlit_app/requirements.txt` puis `streamlit run streamlit_app/app.py`.
+
 ## 📊 Données
 
 Le jeu de données utilisé est **Breast Cancer Wisconsin (Diagnostic)**, chargé avec `sklearn.datasets.load_breast_cancer` : 569 patientes et 30 caractéristiques (rayon, texture, périmètre, concavité…).
